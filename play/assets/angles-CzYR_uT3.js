@@ -1,0 +1,1 @@
+var e=(e,t)=>((t-e)%360+540)%360-180,t=e=>e*Math.PI/180;export{e as n,t};

@@ -1,0 +1,1 @@
+import{t as e}from"./pieces-B9eUqDgK.js";var t=(t,{random:n})=>{if(t.phase!==`build`||!t.board||t.perfect||!n.chance(.03))return null;let r=t.board.flatMap((e,t)=>e===-1?[t]:[]);return r.length>11?{cell:n.pick(r),piece:n.int(0,e.length-1)}:null};export{t as default};

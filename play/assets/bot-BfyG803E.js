@@ -1,0 +1,1 @@
+var e=(e,{random:t,now:n})=>{if(e.out)return null;if(n>=e.shoveAt&&t.chance(.06))return{shove:!0};if(!t.chance(.6))return null;let r=Math.hypot(e.toMiddle.x,e.toMiddle.y),i=e=>Math.max(-1,Math.min(1,e*(r>.5?1.3:.3)+t.range(-.6,.6)));return{x:i(e.toMiddle.x),y:i(e.toMiddle.y)}};export{e as default};

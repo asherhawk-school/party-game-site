@@ -1,0 +1,1 @@
+var e=(e,{random:t})=>e.state===`wait`?t.chance(.006)?{tap:!0}:null:e.state===`late`&&t.chance(.6)?{tap:!0}:null;export{e as default};

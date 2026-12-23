@@ -1,0 +1,1 @@
+import{t as e}from"./shapes-Fzz0iu-8.js";var t=[{name:`yellow`,color:`#ffd23f`},{name:`blue`,color:`#4cc9f0`}].flatMap(({name:t,color:n})=>e.map(e=>({shape:e,color:n,name:`${t} ${e}`})));export{t};

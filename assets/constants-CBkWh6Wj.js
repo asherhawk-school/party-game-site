@@ -1,0 +1,1 @@
+var e=12e4,t=[`#ff6257`,`#ffd23f`,`#4cc9f0`,`#7bd854`,`#ff85c8`,`#ff9b2f`,`#b98cff`,`#6f92ff`];export{e as n,t};

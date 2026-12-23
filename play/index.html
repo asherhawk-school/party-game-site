@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#174a3f" />
+    <title>Party Game</title>
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="./assets/index-uWn5eCfC.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-zXA_Xm6D.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-DOZPdOKB.css">
+  </head>
+  <body>
+    <div id="offline" role="status" hidden>Reconnecting…</div>
+
+    <main id="loading"><p>Connecting…</p></main>
+
+    <main id="enter" hidden>
+      <h1>What's the code?</h1>
+      <p>It's the 4 letters on the TV.</p>
+      <form id="codeForm">
+        <input id="code" aria-label="Room code" inputmode="text" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="ABCD" />
+        <button class="main">Next</button>
+      </form>
+    </main>
+
+    <main id="profile" hidden>
+      <form id="profileForm">
+        <label class="field">Your name
+          <input id="name" autocomplete="nickname" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="Type a name" />
+        </label>
+        <fieldset>
+          <legend>Pick your character</legend>
+          <div id="avatars"></div>
+        </fieldset>
+        <button class="main" id="joinButton">Join</button>
+        <button class="quiet" type="button" id="otherRoom">Different room</button>
+      </form>
+    </main>
+
+    <main id="seat" hidden>
+      <div id="me"></div>
+      <h1 id="myName"></h1>
+      <p id="hint"></p>
+      <button class="main" id="start" hidden>Start</button>
+      <button class="main" id="tilt" hidden>Turn on tilt</button>
+      <ul id="others"></ul>
+      <button class="quiet" id="leave">Leave the room</button>
+    </main>
+
+    <main id="game" hidden></main>
+    <div id="tvGone" role="status" hidden>The TV lost its connection. Hang on.</div>
+
+    <main id="elsewhere" hidden>
+      <h1>You're in another tab</h1>
+      <p>This game is open somewhere else on your phone.</p>
+      <button class="main" id="useThis">Play here instead</button>
+    </main>
+
+    <div id="message" role="alert" hidden></div>
+  </body>
+</html>

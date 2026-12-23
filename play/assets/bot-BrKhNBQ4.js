@@ -1,0 +1,1 @@
+var e=(e,{random:t,memory:n})=>{let r=e.scares>(n.scares??0)&&t.chance(.6);return n.scares=e.scares,n.nerves??(n.nerves=t.range(.12,.3)),{wobble:r?t.range(.5,1):t.range(0,n.nerves)}};export{e as default};

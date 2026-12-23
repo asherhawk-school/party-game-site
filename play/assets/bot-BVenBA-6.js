@@ -1,0 +1,1 @@
+var e=(e,{random:t})=>e.job!==`sonar`&&t.chance(.09)?{move:t.pick([1,-1])}:null;export{e as default};

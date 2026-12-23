@@ -1,0 +1,1 @@
+var e=(e,{now:t,memory:n})=>e.lightAt===null||t<e.lightAt+150||n.done?null:(n.done=!0,{press:!0});export{e as default};

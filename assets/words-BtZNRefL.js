@@ -1,0 +1,1 @@
+var e=e=>e.length<3?e.join(` and `):`${e.slice(0,-1).join(`, `)} and ${e.at(-1)}`;export{e as t};

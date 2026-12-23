@@ -1,0 +1,1 @@
+var e=(e,{random:t,memory:n})=>{if(n.angle??(n.angle=e.angle),n.turn??(n.turn=t.pick([-1,1])),e.inside)return null;n.index===e.index?e.heat<n.heat&&(n.turn*=-1):n.heat=-1,n.index=e.index,n.heat=e.heat;let r=e.heat>=9?t.int(3,8):t.int(8,20);return n.angle=(n.angle+n.turn*r+360)%360,{angle:Math.round(n.angle)}};export{e as default};

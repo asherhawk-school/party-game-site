@@ -1,0 +1,1 @@
+var e=[`#231b2e`,`#e8483d`,`#2f7fe0`,`#f2b705`];export{e as t};

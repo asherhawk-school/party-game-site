@@ -1,0 +1,1 @@
+var e=(e,{random:t,now:n,memory:r})=>{let i=e.beats.find(e=>Math.abs(e-n)<=70);return i===void 0||r.beat===i?null:(r.beat=i,t.chance(.8)?{pull:!0}:null)};export{e as default};

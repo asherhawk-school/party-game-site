@@ -1,0 +1,1 @@
+function e(e,t=12){return[...e.normalize(`NFC`).replace(/\s/gu,` `).replace(/\p{C}/gu,``).replace(/ +/g,` `).trim()].slice(0,t).join(``).trim()}export{e as t};

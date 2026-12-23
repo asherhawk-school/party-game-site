@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Party Game</title>
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="./assets/index-CpqslP0h.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-R788qrqa.js">
+    <link rel="modulepreload" crossorigin href="./assets/token-CTDMTVF9.js">
+    <link rel="modulepreload" crossorigin href="./assets/avatars-0GMcuCYr.js">
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
+    <link rel="modulepreload" crossorigin href="./assets/CanvasPool-zZP2leEl.js">
+    <link rel="modulepreload" crossorigin href="./assets/canvasUtils-DF4tmlTF.js">
+    <link rel="modulepreload" crossorigin href="./assets/getPo2TextureFromSource-ndUwebRm.js">
+    <link rel="modulepreload" crossorigin href="./assets/BatchableSprite-XG_YE4AR.js">
+    <link rel="modulepreload" crossorigin href="./assets/getTextureBatchBindGroup-DI2H-H9E.js">
+    <link rel="modulepreload" crossorigin href="./assets/Graphics-CZXJdq2y.js">
+    <link rel="modulepreload" crossorigin href="./assets/tv-CTFtVLfU.js">
+    <link rel="modulepreload" crossorigin href="./assets/globalHooks-D1aOCiZT.js">
+    <link rel="stylesheet" crossorigin href="./assets/index--o-26fgI.css">
+  </head>
+  <body>
+    <main id="lobby" hidden>
+      <section class="join">
+        <div class="frame qr" id="qr" role="img" aria-label="QR code to join"></div>
+        <div class="how">
+          <h1>Grab your phone</h1>
+          <p>Scan the picture, or open <strong id="address"></strong> and type</p>
+          <div class="code" id="code"></div>
+        </div>
+      </section>
+      <p class="status" id="status" aria-live="polite"></p>
+    </main>
+    <main id="notice" hidden>
+      <h1 id="noticeTitle"></h1>
+      <p id="noticeText"></p>
+      <button id="reopen"></button>
+    </main>
+    <div id="canvas" aria-hidden="true"></div>
+    <section id="flow" hidden></section>
+    <div id="count" aria-hidden="true" hidden></div>
+    <div id="timer" role="timer" hidden></div>
+    <div id="away" role="status" hidden></div>
+    <div id="mute" hidden>Click anywhere to turn on sound</div>
+    <div id="blocked" role="status" hidden>A phone could not connect. Put it on the same Wi-Fi as this screen, and allow this browser to use the local network.</div>
+    <div id="offline" role="status" hidden>Lost the game server. Trying again…</div>
+    <dialog id="dev" aria-label="Developer menu"></dialog>
+  </body>
+</html>

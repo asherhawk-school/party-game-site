@@ -1,0 +1,1 @@
+var e=[{name:`Team Toast`,color:`#ffd23f`},{name:`Team Tuna`,color:`#4cc9f0`}];export{e as t};

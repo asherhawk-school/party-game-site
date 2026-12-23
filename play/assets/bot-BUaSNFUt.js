@@ -1,0 +1,1 @@
+var e=[`Useful`,`Noisy`,`Round-ish`,`Wet`,`Sunday`,`My uncle`,`Expensive`,`Smelly`,`Classic`,`Morning`,`Heavy`,`Sometimes`],t=(t,{random:n})=>n.chance(.03)?t.phase===`clue`&&t.clue===null?{clue:`${n.pick(e)} ${n.int(100,999)}`}:t.phase===`vote`&&t.vote===null?{vote:n.pick(t.others)}:t.phase===`guess`&&t.options?{guess:n.int(0,t.options.length-1)}:null:null;export{t as default};

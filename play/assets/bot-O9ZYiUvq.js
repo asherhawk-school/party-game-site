@@ -1,0 +1,1 @@
+var e=(e,{random:t})=>e.phase===`repeat`&&!e.wrong&&e.typed<e.length&&t.chance(.25)?{pad:t.int(0,3)}:null;export{e as default};

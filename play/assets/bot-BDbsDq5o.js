@@ -1,0 +1,1 @@
+var e=(e,{random:t,now:n})=>{if(e.role===`ghost`)return n>=e.readyAt&&!e.over&&t.chance(.1)?{brick:t.int(0,2)}:null;if(n<e.stunnedUntil||e.holds===``||!t.chance(.33))return null;let r=Number(e.holds[0]);return{row:e.row+1,column:t.chance(.95)?r:(r+1)%3}};export{e as default};

@@ -1,0 +1,1 @@
+var e=12e4;export{e as t};

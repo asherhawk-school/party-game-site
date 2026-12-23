@@ -1,0 +1,1 @@
+var e=(e,{random:t})=>{if(!e.on||!t.chance(.5))return null;let n=()=>t.range(-.45,.45),r=e=>Math.max(-1,Math.min(1,e));return{x:r(e.toMiddle.x*.6+n()),y:r(e.toMiddle.y*.6+n())}};export{e as default};

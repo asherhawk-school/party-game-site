@@ -1,0 +1,1 @@
+var e=(e,{random:t})=>e.phase===`guess`&&e.guess===null&&t.chance(.05)?{guess:t.int(8,26)}:null;export{e as default};
